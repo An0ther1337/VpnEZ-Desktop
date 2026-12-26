@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>VpnEZ</RootNamespace>
+    <AssemblyName>VpnEZ</AssemblyName>
+    <StartupObject>VpnEZ.Program</StartupObject>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Fonts\teletactile.ttf" />
+    <EmbeddedResource Include="Localization\strings-ru.json" />
+    <EmbeddedResource Include="Localization\strings-en.json" />
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="..\..\images\*.png" Link="Assets\Flags\%(Filename)%(Extension)" />
+    <Content Include="Drivers\**\*" Link="Drivers\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

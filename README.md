@@ -4,6 +4,10 @@
 >
 > This application is intended for personal use only.
 
+### Другие версии
+
+- Приложение для Android: https://play.google.com/store/apps/details?id=com.an0ther.vpnez
+
 ## Русский
 
 ### Инструкция
@@ -89,3 +93,12 @@ The **Exclusions from VPN** button lets you choose applications (and their child
 ### Dependencies
 
 - To build from source: **.NET 8 SDK**.
+
+---
+
+### Обратная связь
+
+Приложение ещё сырое, поэтому возможны баги.
+
+- Discord: @an0ther_777
+- Telegram: https://t.me/an0ther1337

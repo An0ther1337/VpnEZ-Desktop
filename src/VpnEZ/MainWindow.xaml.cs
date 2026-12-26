@@ -12,7 +12,7 @@ namespace VpnEZ;
 
 public partial class MainWindow : Window
 {
-    private const string GitHubUrl = "https://github.com/An0ther1337/Vpn-Ez-Desktop";
+    private const string GitHubUrl = "https://github.com/An0ther1337/VpnEZ-Desktop";
 
     private readonly VpnGateApiClient _apiClient = new();
     private readonly ServerRepository _repository = new();

@@ -30,6 +30,8 @@
 
 Кнопка «Исключения из VPN» позволяет выбрать приложения (и их дочерние процессы), которые пойдут через обычное подключение, минуя VPN. Весь остальной трафик останется в туннеле. При первом применении Windows запросит права администратора и установит драйвер. Нужна Windows 10 2004+ x64 и выше.
 
+#### Приложение использует серверы VPN Gate, не записывает и не хранит логи
+
 ---
 
 ## English
@@ -53,6 +55,8 @@ Before connecting, make sure no other VPN is running and no local system proxy (
 #### VPN exclusions
 
 The **Exclusions from VPN** button lets you choose applications (and their child processes) that will use the regular connection, bypassing the VPN. All other traffic stays in the tunnel. On first use Windows will request administrator rights and install the driver. Requires Windows 10 2004+ x64 or newer.
+
+#### The application uses VPN Gate servers and does not record or store logs
 
 ---
 

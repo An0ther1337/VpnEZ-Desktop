@@ -1,8 +1,8 @@
 # VpnEZ Desktop
 
-> Приложение предназначено только для личного использования.
+> Приложение предназначено только для личного использования. При использовании ЛЮБОГО впн всегда соблюдайте цифровую гигиену.
 >
-> This application is intended for personal use only.
+> This application is intended for personal use only. When using ANY vpn, always practice digital hygiene.
 
 ### Другие версии
 
